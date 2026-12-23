@@ -1,39 +1,39 @@
 class RomWeaver < Formula
   desc "ROM toolkit: apply IPS/BPS/xdelta patches, convert CHD/RVZ/Z3DS, identify ROMs"
   homepage "https://rom-weaver.com"
-  version "0.29.1"
+  version "0.29.2"
   license "AGPL-3.0-or-later"
   depends_on "brotli" => :build
 
   resource "cli-assets" do
-    url "https://github.com/rom-weaver/rom-weaver/releases/download/v0.29.1/rom-weaver-cli-assets.tar.gz"
-    sha256 "c8be92dd8e7dce0a75dc43839d632602da2d247b39e17298d35a0c888d589ec6"
+    url "https://github.com/rom-weaver/rom-weaver/releases/download/v0.29.2/rom-weaver-cli-assets.tar.gz"
+    sha256 "d761afcb2c32454301153c5cf8502c38626a837e4358f48b76c39e89897a58fb"
   end
 
   resource "identify-data" do
-    url "https://github.com/rom-weaver/rom-weaver/releases/download/v0.29.1/rom-weaver-identify-data.tar.br", using: :nounzip
+    url "https://github.com/rom-weaver/rom-weaver/releases/download/v0.29.2/rom-weaver-identify-data.tar.br", using: :nounzip
     sha256 "a710a14fcca32aef36015cf7fc8cca9795d7a16f2efa335d4d148f05ac783cbf"
   end
 
   on_macos do
     on_arm do
-      url "https://github.com/rom-weaver/rom-weaver/releases/download/v0.29.1/rom-weaver-darwin-arm64.tar.gz"
-      sha256 "134d2991113d85c0cac4c0239de19ea879d3ff32b18d03ad427afe1541b3e6e6"
+      url "https://github.com/rom-weaver/rom-weaver/releases/download/v0.29.2/rom-weaver-darwin-arm64.tar.gz"
+      sha256 "08418dd5122a77e82b3ff2390a4b9c0b1103cf05626db4e1aa7ae6a8be614d5c"
     end
     on_intel do
-      url "https://github.com/rom-weaver/rom-weaver/releases/download/v0.29.1/rom-weaver-darwin-x64.tar.gz"
-      sha256 "5a19deba7491b25ebb5ddfbb498f63bc6e3b1d4ec90c51aef165e30cb11a092c"
+      url "https://github.com/rom-weaver/rom-weaver/releases/download/v0.29.2/rom-weaver-darwin-x64.tar.gz"
+      sha256 "6b3707c5ac7452d8725e07adda5f2fe4db72fa43a641986f42f3a57a1ad5584a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/rom-weaver/rom-weaver/releases/download/v0.29.1/rom-weaver-linux-arm64-musl.tar.gz"
-      sha256 "defcf11bf0af5421d714f0f863e9966ca48828183a12bde68f6d9a14536c29e7"
+      url "https://github.com/rom-weaver/rom-weaver/releases/download/v0.29.2/rom-weaver-linux-arm64-musl.tar.gz"
+      sha256 "a629d893c2121e16eff171b89b6a986f9e7b6cbc3c551a57cd7c65ca63cef03a"
     end
     on_intel do
-      url "https://github.com/rom-weaver/rom-weaver/releases/download/v0.29.1/rom-weaver-linux-x64-gnu.tar.gz"
-      sha256 "b643c1fc5e12e50240364c88cf57279c558d63dd8d778f3068ac0cf6b1ea93ab"
+      url "https://github.com/rom-weaver/rom-weaver/releases/download/v0.29.2/rom-weaver-linux-x64-gnu.tar.gz"
+      sha256 "70cb1765590fe5dd38d45eb344670c6f33dee430053a46f1ee9cf6f7add8a04f"
     end
   end
 
